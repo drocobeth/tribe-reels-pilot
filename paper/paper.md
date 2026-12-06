@@ -67,7 +67,7 @@ Two features of Table 1 matter later. In Channel A, watch-through is unrelated t
 
 Each reel was passed through TRIBE v2 [4] (weights `facebook/tribev2`), which predicts the fMRI response of an average viewer at 20,484 points of the fsaverage5 cortical surface, once per second of video. Its predictions are shifted back by 5 s to compensate for the haemodynamic lag. TRIBE takes its inputs from pretrained encoders of video (V-JEPA 2 [8]), audio (w2v-BERT 2.0 [9]) and words (Llama 3.2 3B [10]), and builds timed word events from the audio track with its own transcription step.
 
-We used Meta's released code with one change: a fix to word timing in clips that TRIBE splits into chunks (upstream issue 85). For the word encoder we used `unsloth/Llama-3.2-3B`, a public copy of Meta's Llama 3.2 3B; its weight files have the same sizes as the official ones but are not byte-identical.
+We used Meta's released code with one change: a fix to word timing in clips that TRIBE splits into chunks (upstream issue 85). For the word encoder we used `unsloth/Llama-3.2-3B`, a public copy of Meta's Llama 3.2 3B; its two weight files are the same files as the official ones (the same git-lfs pointers, hence the same SHA-256 and size); only the tokenizer and configuration files were re-saved.
 
 Each reel was predicted twice: with all events, and with the word events removed. Figure 2 shows an example of each kind of output.
 

@@ -61,7 +61,7 @@ A clean null on any of these is a result and gets reported.
 
 ## 8. Compute so far
 - TRIBE v2 (our patched copy: Meta's code plus the long-clip word fix, issue #85) on a Community RTX 5000 Ada at $0.49/h; about 10 min per film, mostly the video model; 31 films ≈ 5–6 h ≈ $3.
-- Text model: `unsloth/Llama-3.2-3B`, a public copy of Meta's Llama 3.2 3B (same weight-file sizes as `meta-llama/Llama-3.2-3B`; the files are not byte-identical). No rerun with the official files (owner, 5 Dec 2026: it is the same model); the paper names the copy that was used.
+- Text model: `unsloth/Llama-3.2-3B`, a public copy of Meta's Llama 3.2 3B (its two weight files are the same files as in `meta-llama/Llama-3.2-3B`: both repositories list the same git-lfs pointers, so the same SHA-256 and size; the tokenizer and configuration files were re-saved and differ). No rerun with the official files (owner, 5 Dec 2026: it is the same model); the paper names the copy that was used.
 - tribeV2_ViralAnalyser eagle test done ($0.32 including failed hosts).
 
 ## 9. Risks

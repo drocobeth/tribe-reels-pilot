@@ -1,0 +1,83 @@
+H6 | trained on 80 Five Wise Tales reels (2026-12-05T154907-reels-media-and-insights-raw.json) | swapscene.ai: 14 reels (2026-12-05T195020-reels-media-and-insights-raw.json), 4 left out: [('2026-12-05_18134705692747330', 'metrics read under 5 days after posting'), ('2026-12-05_18113711246261135', 'metrics read under 5 days after posting'), ('2026-12-04_17881769259565632', 'metrics read under 5 days after posting'), ('2026-12-03_18184896211431554', 'metrics read under 5 days after posting')]
+
+== trained on all 80 (the test); r2_test is against the Five Wise Tales average
+          outcome                   set  n_test  r_test  r2_test
+    watch_through               context      14  -0.702   -0.233
+    watch_through              baseline      14  -0.558   -0.167
+    watch_through              va_score      14   0.115   -0.000
+    watch_through             tribe_gfp      14  -0.212   -0.043
+    watch_through         tribe_regions      14   0.779    0.720
+    watch_through tribe_regions_nowords      14   0.441    0.313
+    watch_through             tribe_all      14   0.726    0.450
+    watch_through        baseline+tribe      14   0.610    0.313
+share_save_per_1k               context      14  -0.212   -0.000
+share_save_per_1k              baseline      14   0.373   -0.000
+share_save_per_1k              va_score      14  -0.174   -0.000
+share_save_per_1k             tribe_gfp      14  -0.497   -0.000
+share_save_per_1k         tribe_regions      14  -0.271   -0.070
+share_save_per_1k tribe_regions_nowords      14  -0.355   -0.019
+share_save_per_1k             tribe_all      14  -0.292   -0.076
+share_save_per_1k        baseline+tribe      14  -0.235   -0.054
+      avg_watch_s               context      14   0.585    0.846
+      avg_watch_s              baseline      14   0.417    0.689
+      avg_watch_s              va_score      14  -0.098    0.000
+      avg_watch_s             tribe_gfp      14  -0.065    0.494
+      avg_watch_s         tribe_regions      14  -0.159   -1.768
+      avg_watch_s tribe_regions_nowords      14  -0.707   -0.715
+      avg_watch_s             tribe_all      14  -0.279   -0.794
+      avg_watch_s        baseline+tribe      14  -0.327   -0.484
+        log_views               context      14   0.116    0.000
+        log_views              baseline      14  -0.023    0.000
+        log_views              va_score      14  -0.164   -0.000
+        log_views             tribe_gfp      14   0.005    0.000
+        log_views         tribe_regions      14   0.485    0.029
+        log_views tribe_regions_nowords      14   0.335    0.000
+        log_views             tribe_all      14   0.448    0.019
+        log_views        baseline+tribe      14   0.417    0.001
+
+== trained on the first 61 (check); r2_test is against the Five Wise Tales average
+          outcome                   set  n_test  r_test  r2_test
+    watch_through               context      14  -0.658   -0.334
+    watch_through              baseline      14  -0.102    0.126
+    watch_through              va_score      14   0.115   -0.005
+    watch_through             tribe_gfp      14  -0.228   -0.125
+    watch_through         tribe_regions      14   0.731    0.533
+    watch_through tribe_regions_nowords      14   0.451    0.350
+    watch_through             tribe_all      14   0.699    0.424
+    watch_through        baseline+tribe      14   0.683    0.499
+share_save_per_1k               context      14  -0.063   -0.000
+share_save_per_1k              baseline      14   0.194   -0.001
+share_save_per_1k              va_score      14  -0.174   -0.002
+share_save_per_1k             tribe_gfp      14  -0.512   -0.009
+share_save_per_1k         tribe_regions      14  -0.436   -0.037
+share_save_per_1k tribe_regions_nowords      14  -0.409   -0.009
+share_save_per_1k             tribe_all      14  -0.455   -0.041
+share_save_per_1k        baseline+tribe      14  -0.441   -0.028
+      avg_watch_s               context      14   0.630    0.869
+      avg_watch_s              baseline      14   0.473    0.450
+      avg_watch_s              va_score      14  -0.098    0.000
+      avg_watch_s             tribe_gfp      14   0.007    0.405
+      avg_watch_s         tribe_regions      14  -0.140   -2.138
+      avg_watch_s tribe_regions_nowords      14  -0.506   -0.449
+      avg_watch_s             tribe_all      14  -0.419   -4.187
+      avg_watch_s        baseline+tribe      14   0.138    0.095
+        log_views               context      14   0.116    0.002
+        log_views              baseline      14  -0.130   -0.131
+        log_views              va_score      14  -0.164   -0.000
+        log_views             tribe_gfp      14   0.110    0.126
+        log_views         tribe_regions      14   0.369    0.030
+        log_views tribe_regions_nowords      14  -0.159   -0.000
+        log_views             tribe_all      14   0.374    0.034
+        log_views        baseline+tribe      14   0.159   -0.034
+Traceback (most recent call last):
+  File "/Users/saadanwer/MyExperiments/tools/tribev2/study/swap_test.py", line 38, in <module>
+    a = pg.corr(swap.pred, swap.avg_watch_s, alternative="greater")
+  File "/Users/saadanwer/.cache/uv/environments-v2/swap-test-5c82047d06b4319d/lib/python3.13/site-packages/pingouin/correlation.py", line 660, in corr
+    stats["BF10"] = bayesfactor_pearson(r, n_clean, alternative=alternative)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saadanwer/.cache/uv/environments-v2/swap-test-5c82047d06b4319d/lib/python3.13/site-packages/pingouin/bayesian.py", line 296, in bayesfactor_pearson
+    _is_mpmath_installed(raise_error=True)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/saadanwer/.cache/uv/environments-v2/swap-test-5c82047d06b4319d/lib/python3.13/site-packages/pingouin/utils.py", line 426, in _is_mpmath_installed
+    raise OSError("mpmath needs to be installed. Please use `pip install mpmath`.")
+OSError: mpmath needs to be installed. Please use `pip install mpmath`.

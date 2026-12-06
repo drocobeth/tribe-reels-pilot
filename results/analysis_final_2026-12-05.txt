@@ -1,0 +1,100 @@
+REAL | metrics 2026-12-05T154907-reels-media-and-insights-raw.json | 77 reels usable: 61 train, 16 held out (newest) | 3 skipped
+          outcome                   set  n  n_features  r2_cv  ci_lo  ci_hi  perm_p
+    watch_through               context 61           4  0.072 -0.113  0.166   0.010
+    watch_through              baseline 61          14  0.047 -0.174  0.161   0.020
+    watch_through              va_score 61           1 -0.042 -0.173  0.010   0.617
+    watch_through             tribe_gfp 61           5 -0.014 -0.175  0.067   0.066
+    watch_through         tribe_regions 61          44  0.041 -0.372  0.244   0.012
+    watch_through tribe_regions_nowords 61          44  0.035 -0.122  0.144   0.038
+    watch_through             tribe_all 61          49 -0.027 -0.500  0.231   0.094
+    watch_through        baseline+tribe 61          63  0.210 -0.013  0.335   0.002
+share_save_per_1k               context 61           4 -0.036 -0.135 -0.035   0.477
+share_save_per_1k              baseline 61          14 -0.054 -0.164 -0.044   0.625
+share_save_per_1k              va_score 61           1 -0.072 -0.186 -0.052   0.940
+share_save_per_1k             tribe_gfp 61           5 -0.144 -0.318 -0.075   0.990
+share_save_per_1k         tribe_regions 61          44 -0.045 -0.148 -0.026   0.531
+share_save_per_1k tribe_regions_nowords 61          44 -0.049 -0.150 -0.041   0.545
+share_save_per_1k             tribe_all 61          49 -0.045 -0.147 -0.026   0.495
+share_save_per_1k        baseline+tribe 61          63 -0.051 -0.155 -0.035   0.541
+      avg_watch_s               context 61           4  0.422  0.221  0.559   0.002
+      avg_watch_s              baseline 61          14  0.366  0.139  0.525   0.002
+      avg_watch_s              va_score 61           1 -0.034 -0.127 -0.034   0.250
+      avg_watch_s             tribe_gfp 61           5  0.216 -0.020  0.360   0.002
+      avg_watch_s         tribe_regions 61          44  0.316 -0.004  0.532   0.002
+      avg_watch_s tribe_regions_nowords 61          44  0.390  0.170  0.554   0.002
+      avg_watch_s             tribe_all 61          49  0.479  0.196  0.671   0.002
+      avg_watch_s        baseline+tribe 61          63  0.433  0.215  0.596   0.002
+        log_views               context 61           4 -0.045 -0.141 -0.040   0.577
+        log_views              baseline 61          14 -0.081 -0.212 -0.059   0.848
+        log_views              va_score 61           1 -0.034 -0.126 -0.034   0.367
+        log_views             tribe_gfp 61           5 -0.050 -0.252  0.002   0.593
+        log_views         tribe_regions 61          44 -0.095 -0.240 -0.059   0.822
+        log_views tribe_regions_nowords 61          44 -0.047 -0.148 -0.035   0.491
+        log_views             tribe_all 61          49 -0.097 -0.244 -0.061   0.840
+        log_views        baseline+tribe 61          63 -0.134 -0.392 -0.058   0.916 
+
+hypothesis           outcome              a                     b  r2_diff  ci_lo  ci_hi
+        H1     watch_through      tribe_all              baseline   -0.073 -0.506  0.203
+        H1     watch_through baseline+tribe              baseline    0.163  0.055  0.278
+        H3     watch_through      tribe_all              va_score    0.015 -0.444  0.307
+        H4     watch_through  tribe_regions tribe_regions_nowords    0.006 -0.358  0.196
+        H1 share_save_per_1k      tribe_all              baseline    0.009 -0.019  0.033
+        H1 share_save_per_1k baseline+tribe              baseline    0.003 -0.018  0.022
+        H3 share_save_per_1k      tribe_all              va_score    0.027 -0.011  0.067
+        H4 share_save_per_1k  tribe_regions tribe_regions_nowords    0.004 -0.026  0.026
+        H1       avg_watch_s      tribe_all              baseline    0.113 -0.122  0.319
+        H1       avg_watch_s baseline+tribe              baseline    0.067 -0.053  0.198
+        H3       avg_watch_s      tribe_all              va_score    0.513  0.254  0.724
+        H4       avg_watch_s  tribe_regions tribe_regions_nowords   -0.074 -0.296  0.070
+        H1         log_views      tribe_all              baseline   -0.016 -0.072  0.028
+        H1         log_views baseline+tribe              baseline   -0.052 -0.219  0.024
+        H3         log_views      tribe_all              va_score   -0.063 -0.170 -0.021
+        H4         log_views  tribe_regions tribe_regions_nowords   -0.048 -0.133 -0.016 
+
+          outcome      score  n      r           ci95     p  bf01  equivalent_to_null
+    watch_through va_overall 61  0.212  [-0.04, 0.44] 0.101 1.681               False
+    watch_through   gfp_mean 61 -0.005  [-0.26, 0.25] 0.969 6.250               False
+    watch_through gfp_first3 61 -0.176  [-0.41, 0.08] 0.175 2.545               False
+share_save_per_1k va_overall 61 -0.140  [-0.38, 0.12] 0.282 3.546               False
+share_save_per_1k   gfp_mean 61 -0.216  [-0.44, 0.04] 0.094 1.592               False
+share_save_per_1k gfp_first3 61 -0.015  [-0.27, 0.24] 0.910 6.211               False
+      avg_watch_s va_overall 61  0.022  [-0.23, 0.27] 0.868 6.173               False
+      avg_watch_s   gfp_mean 61 -0.456 [-0.63, -0.23] 0.000 0.008               False
+      avg_watch_s gfp_first3 61 -0.341  [-0.55, -0.1] 0.007 0.182               False
+        log_views va_overall 61  0.111  [-0.15, 0.35] 0.396 4.405               False
+        log_views   gfp_mean 61 -0.079  [-0.32, 0.18] 0.547 5.236               False
+        log_views gfp_first3 61 -0.071  [-0.32, 0.18] 0.585 5.405               False 
+
+          outcome                   set  n_test  r_test  r2_test
+    watch_through               context      16   0.149   -0.449
+    watch_through              baseline      16   0.045   -0.474
+    watch_through              va_score      16   0.060   -0.012
+    watch_through             tribe_gfp      16  -0.447   -0.226
+    watch_through         tribe_regions      16   0.306    0.075
+    watch_through tribe_regions_nowords      16   0.495    0.101
+    watch_through             tribe_all      16   0.106   -0.042
+    watch_through        baseline+tribe      16   0.148   -0.129
+share_save_per_1k               context      16   0.127   -0.000
+share_save_per_1k              baseline      16   0.252    0.000
+share_save_per_1k              va_score      16  -0.335   -0.011
+share_save_per_1k             tribe_gfp      16   0.007   -0.001
+share_save_per_1k         tribe_regions      16   0.462    0.011
+share_save_per_1k tribe_regions_nowords      16   0.270   -0.000
+share_save_per_1k             tribe_all      16   0.429    0.010
+share_save_per_1k        baseline+tribe      16   0.476    0.007
+      avg_watch_s               context      16   0.632    0.318
+      avg_watch_s              baseline      16   0.393    0.196
+      avg_watch_s              va_score      16   0.382    0.000
+      avg_watch_s             tribe_gfp      16   0.250    0.174
+      avg_watch_s         tribe_regions      16   0.448    0.401
+      avg_watch_s tribe_regions_nowords      16   0.537    0.452
+      avg_watch_s             tribe_all      16   0.382   -0.384
+      avg_watch_s        baseline+tribe      16   0.413    0.374
+        log_views               context      16   0.246   -0.001
+        log_views              baseline      16  -0.301   -0.067
+        log_views              va_score      16  -0.125   -0.000
+        log_views             tribe_gfp      16   0.041   -0.082
+        log_views         tribe_regions      16   0.183    0.002
+        log_views tribe_regions_nowords      16   0.001   -0.001
+        log_views             tribe_all      16   0.176    0.001
+        log_views        baseline+tribe      16   0.078   -0.017

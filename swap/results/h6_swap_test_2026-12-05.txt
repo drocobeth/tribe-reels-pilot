@@ -1,0 +1,88 @@
+H6 | trained on 80 Five Wise Tales reels (2026-12-05T154907-reels-media-and-insights-raw.json) | swapscene.ai: 14 reels (2026-12-05T195020-reels-media-and-insights-raw.json), 4 left out: [('2026-12-05_18134705692747330', 'metrics read under 5 days after posting'), ('2026-12-05_18113711246261135', 'metrics read under 5 days after posting'), ('2026-12-04_17881769259565632', 'metrics read under 5 days after posting'), ('2026-12-03_18184896211431554', 'metrics read under 5 days after posting')]
+
+== trained on all 80 (the test); r2_test is against the Five Wise Tales average
+          outcome                   set  n_test  r_test  r2_test
+    watch_through               context      14  -0.702   -0.233
+    watch_through              baseline      14  -0.558   -0.167
+    watch_through              va_score      14   0.115   -0.000
+    watch_through             tribe_gfp      14  -0.212   -0.043
+    watch_through         tribe_regions      14   0.779    0.720
+    watch_through tribe_regions_nowords      14   0.441    0.313
+    watch_through             tribe_all      14   0.726    0.450
+    watch_through        baseline+tribe      14   0.610    0.313
+share_save_per_1k               context      14  -0.212   -0.000
+share_save_per_1k              baseline      14   0.373   -0.000
+share_save_per_1k              va_score      14  -0.174   -0.000
+share_save_per_1k             tribe_gfp      14  -0.497   -0.000
+share_save_per_1k         tribe_regions      14  -0.271   -0.070
+share_save_per_1k tribe_regions_nowords      14  -0.355   -0.019
+share_save_per_1k             tribe_all      14  -0.292   -0.076
+share_save_per_1k        baseline+tribe      14  -0.235   -0.054
+      avg_watch_s               context      14   0.585    0.846
+      avg_watch_s              baseline      14   0.417    0.689
+      avg_watch_s              va_score      14  -0.098    0.000
+      avg_watch_s             tribe_gfp      14  -0.065    0.494
+      avg_watch_s         tribe_regions      14  -0.159   -1.768
+      avg_watch_s tribe_regions_nowords      14  -0.707   -0.715
+      avg_watch_s             tribe_all      14  -0.279   -0.794
+      avg_watch_s        baseline+tribe      14  -0.327   -0.484
+        log_views               context      14   0.116    0.000
+        log_views              baseline      14  -0.023    0.000
+        log_views              va_score      14  -0.164   -0.000
+        log_views             tribe_gfp      14   0.005    0.000
+        log_views         tribe_regions      14   0.485    0.029
+        log_views tribe_regions_nowords      14   0.335    0.000
+        log_views             tribe_all      14   0.448    0.019
+        log_views        baseline+tribe      14   0.417    0.001
+
+== trained on the first 61 (check); r2_test is against the Five Wise Tales average
+          outcome                   set  n_test  r_test  r2_test
+    watch_through               context      14  -0.658   -0.334
+    watch_through              baseline      14  -0.102    0.126
+    watch_through              va_score      14   0.115   -0.005
+    watch_through             tribe_gfp      14  -0.228   -0.125
+    watch_through         tribe_regions      14   0.731    0.533
+    watch_through tribe_regions_nowords      14   0.451    0.350
+    watch_through             tribe_all      14   0.699    0.424
+    watch_through        baseline+tribe      14   0.683    0.499
+share_save_per_1k               context      14  -0.063   -0.000
+share_save_per_1k              baseline      14   0.194   -0.001
+share_save_per_1k              va_score      14  -0.174   -0.002
+share_save_per_1k             tribe_gfp      14  -0.512   -0.009
+share_save_per_1k         tribe_regions      14  -0.436   -0.037
+share_save_per_1k tribe_regions_nowords      14  -0.409   -0.009
+share_save_per_1k             tribe_all      14  -0.455   -0.041
+share_save_per_1k        baseline+tribe      14  -0.441   -0.028
+      avg_watch_s               context      14   0.630    0.869
+      avg_watch_s              baseline      14   0.473    0.450
+      avg_watch_s              va_score      14  -0.098    0.000
+      avg_watch_s             tribe_gfp      14   0.007    0.405
+      avg_watch_s         tribe_regions      14  -0.140   -2.138
+      avg_watch_s tribe_regions_nowords      14  -0.506   -0.449
+      avg_watch_s             tribe_all      14  -0.419   -4.187
+      avg_watch_s        baseline+tribe      14   0.138    0.095
+        log_views               context      14   0.116    0.002
+        log_views              baseline      14  -0.130   -0.131
+        log_views              va_score      14  -0.164   -0.000
+        log_views             tribe_gfp      14   0.110    0.126
+        log_views         tribe_regions      14   0.369    0.030
+        log_views tribe_regions_nowords      14  -0.159   -0.000
+        log_views             tribe_all      14   0.374    0.034
+        log_views        baseline+tribe      14   0.159   -0.034
+H6a carry-over: r=-0.159 CI95=[-0.58  1.  ] p(one-sided)=0.7064 -> NOT SUPPORTED
+H6b more than length: r=0.341 CI95=[-0.16  1.  ] p(one-sided)=0.1272 -> NOT SUPPORTED
+                        name  length_s  avg_watch_s      pred  watch_through
+2026-11-11_18083396048423931     14.14         7.32 45.270000           0.52
+2026-11-11_17965678686233463     13.85         5.91 63.639999           0.43
+2026-11-12_18134524117762567     25.08        10.07 43.369999           0.40
+2026-11-13_18155923120543035     19.53         6.94 65.180000           0.36
+2026-11-13_18650610043024553      9.01         6.70 67.470001           0.74
+2026-11-13_18120627079789402     22.00        11.81 47.660000           0.54
+2026-11-13_17871507612659027     19.94        11.00 49.959999           0.55
+2026-11-13_18153118117549731    106.35        16.21 33.720001           0.15
+2026-11-15_18114188753229527     17.02         6.33 34.139999           0.37
+2026-11-15_17919551904536386     13.68         4.32 22.049999           0.32
+2026-11-16_17940453732127099     48.13        24.43 65.639999           0.51
+2026-11-16_18204533728376451     57.26         9.70 18.559999           0.17
+2026-11-21_18082416668741273     63.44         7.84 13.870000           0.12
+2026-11-26_18098361341682359     88.04        29.20 12.290000           0.33

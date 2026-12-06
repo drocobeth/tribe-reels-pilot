@@ -93,7 +93,7 @@ Each feature set was scored with the same model: standardisation followed by rid
 
 In the training reels, predictions were made by leaving one reel out at a time. The score is prediction R²: one minus the squared error of the predictions divided by the squared error of always guessing the average. A value of 0 means no better than the average, and negative values mean worse. Uncertainty is a 95% bootstrap interval over reels (2,000 resamples) and a permutation p-value (500 shuffles of the outcome with the whole model refitted, so the smallest possible p is 0.002).
 
-For held-out reels and for Channel B, models were fitted once on the training reels and applied unchanged. R² is then measured against the training average, and the correlation between predictions and outcomes is reported beside it.
+For the held-out reels of Channel A, models were fitted once on the 61 training reels and applied unchanged. For Channel B, where the test reels come from another channel, models were fitted on all 80 Channel A reels. R² is then measured against the average of the reels the model was fitted on, and the correlation between predictions and outcomes is reported beside it.
 
 Single scores (the heuristic score, mean field power, field power in the first 3 s) were also correlated directly with each outcome, as in [6], with a Bayes factor for no effect and an equivalence test against |r| = 0.14 [13].
 
@@ -263,7 +263,7 @@ Why would the same model do little within Channel A (R² 0.07 to 0.12 on held-ou
 
 ### Limitations
 
-- **Sample size.** With 61 training reels and 14 to 19 test reels, only large effects can be detected, and equivalence to zero could not be established for any score.
+- **Sample size.** The Channel A tests rest on 61 training reels and 16 to 19 held-out reels; the Channel B tests rest on models trained on all 80 Channel A reels and 14 test reels. At these sizes only large effects can be detected, and equivalence to zero could not be established for any score.
 - **Two channels, one owner.** The channels share an owner and small audiences (median views 1,452 and 569), which limits how far the results generalise.
 - **Platform noise.** Distribution on Instagram depends on factors outside the video. Metrics were read between 5 and 45 days after posting.
 - **Held-out reels are the newest reels.** Time and style are confounded in Channel A: newer reels are longer and all open with narration.

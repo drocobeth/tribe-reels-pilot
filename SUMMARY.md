@@ -8,7 +8,7 @@ Scientists have shown that brain scans of a few dozen people watching a video ca
 
 Meta has released a computer model called TRIBE v2. You give it a video, and it estimates how an average person's brain would respond, second by second, with no scanner and no viewers. Some tools already turn that estimate into a "will this go viral" score.
 
-We wanted to know whether this works on real Instagram Reels.
+Running reels through the model is exactly what it is for. What Meta does not claim is the next step: that the simulated brain response tells you how a video will perform. That step is what we tested, on real Instagram Reels.
 
 ## What we did
 
@@ -34,6 +34,8 @@ We wanted to know whether this works on real Instagram Reels.
 
 So for the things creators care about most, views and shares, the simulated brain told us nothing.
 
+One limit matters here: none of these reels went viral. In the main channel, views ranged from a few hundred to about five thousand. So we tested whether the differences between ordinary reels can be predicted, not whether a hit can be.
+
 ## The one result worth following up
 
 We trained a small model on the 80 folk-tale reels and asked it to predict the **share of each reel that people watch** on the second channel, which it had never seen.
@@ -55,7 +57,7 @@ It did well. On a scale where 0 means no link and 1 means a perfect match, its p
 ## What this means if you make videos
 
 - Be sceptical of brain-based "virality scores". The one we tested predicted nothing in our data.
-- Nothing here predicts whether a reel will get many views or shares.
+- Nothing here predicts which ordinary reel gets more views or shares. We had no viral reels, so we could not test whether a hit can be predicted.
 - There is an early sign that this kind of model can tell which reels people will watch more of. It is a sign, not proof.
 
 ## What happens next

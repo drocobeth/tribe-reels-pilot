@@ -16,7 +16,7 @@ Encoding models change the cost. TRIBE v2 [4] predicts whole-cortex fMRI respons
 
 The evidence so far is thin. The one direct test we know of, by Sahu and Pandey [6], compared a global signal from the original TRIBE model [15] with YouTube "most replayed" curves for 48 videos. It found no effect once position in the video was controlled (partial r = 0.058, 95% interval -0.04 to 0.15) and no gain over loudness and motion. A related audit by Rodrigues [16] used TRIBE v2's predicted responses to forecast the memorability of short videos and compared them with the model's own visual backbone as a matched control; which of the two did better depended on the dataset.
 
-This paper tests the idea on short-form video with real platform outcomes. It differs from the earlier test in four ways:
+TRIBE v2 is presented as predicting brain responses to almost any sight or sound, so running reels through it is its intended use. What its authors do not claim is the next step, from a predicted brain response to how a video performs. That step is what this paper tests, on short-form video with real platform outcomes. It differs from the earlier test in four ways:
 
 1. The outcomes are per-reel platform metrics for Instagram Reels (watch time, shares, saves, views), not within-video replay curves.
 2. The main sample comes from one channel with one style, which removes differences of genre, format and audience between videos.
@@ -264,6 +264,7 @@ Why would the same model do little within Channel A (R² 0.07 to 0.12 on held-ou
 ### Limitations
 
 - **Sample size.** The Channel A tests rest on 61 training reels and 16 to 19 held-out reels; the Channel B tests rest on models trained on all 80 Channel A reels and 14 test reels. At these sizes only large effects can be detected, and equivalence to zero could not be established for any score.
+- **No viral reels.** Views ranged from 335 to 4,927 in Channel A, and only one Channel B reel passed 2,000 (31,098). The study therefore tests whether differences among ordinary reels can be predicted. It cannot say whether the rare reel that reaches a very large audience could be predicted; that needs a sample that contains such reels.
 - **Two channels, one owner.** The channels share an owner and small audiences (median views 1,452 and 569), which limits how far the results generalise.
 - **Platform noise.** Distribution on Instagram depends on factors outside the video. Metrics were read between 5 and 45 days after posting.
 - **Held-out reels are the newest reels.** Time and style are confounded in Channel A: newer reels are longer and all open with narration.
@@ -273,7 +274,7 @@ Why would the same model do little within Channel A (R² 0.07 to 0.12 on held-ou
 
 ## 7. Conclusion
 
-In a pre-registered pilot on Instagram Reels, simulated brain responses from TRIBE v2 did not predict shares, saves or views, and training-set gains in watch-through did not survive a held-out test. Heuristic scores built on the raw predictions had no value. One exploratory result, the transfer of a watch-through model to a second channel, is strong enough to deserve the confirmation test that is now registered. Until that test is run, the evidence does not support using simulated brain responses to forecast how a short video will perform.
+In a pre-registered pilot on Instagram Reels, simulated brain responses from TRIBE v2 did not predict shares, saves or views, and training-set gains in watch-through did not survive a held-out test. Heuristic scores built on the raw predictions had no value. One exploratory result, the transfer of a watch-through model to a second channel, is strong enough to deserve the confirmation test that is now registered. Until that test is run, the evidence does not support using simulated brain responses to forecast how a short video will perform. Because neither channel had viral reels, the study is silent on whether exceptional reach can be predicted.
 
 ## Data and code
 

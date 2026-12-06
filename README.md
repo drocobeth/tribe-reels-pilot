@@ -4,6 +4,7 @@ Code, study plan, per-reel tables and saved outputs for the paper
 
 > **Simulated brain responses and short-video performance: a pre-registered pilot of TRIBE v2 on Instagram Reels from two channels.** Saad Anwer, 2026.
 
+- A plain-language summary for non-specialists: [`SUMMARY.md`](SUMMARY.md)
 - The paper: [`paper/paper.pdf`](paper/paper.pdf)
 - The predicted cortical responses for all 94 reels: [doi.org/10.5281/zenodo.24885720](https://doi.org/10.5281/zenodo.24885720)
 
